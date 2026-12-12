@@ -6,7 +6,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Build -->
-    <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.100" />
+    <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.101" />
     <!-- Database providers (tests and samples only; MicroORM itself has no provider dependency) -->
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.0" />
     <PackageVersion Include="Npgsql" Version="11.0.0" />
